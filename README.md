@@ -1,8 +1,8 @@
 # The One-Sentence Dev Horror Story
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-pad1221-the-one-sentence-dev-horror-story-767a61c9)
-[![GitHub](https://img.shields.io/badge/GitHub-salim2242005%2Fone--sentence--dev--horror--story-black)](https://github.com/salim2242005/one-sentence-dev-horror-story)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![make.fun · u-pad1221-the-one-sentence-dev-horror-story-767a61c9](https://make.fun/badge/u-pad1221-the-one-sentence-dev-horror-story-767a61c9.svg)](https://make.fun/bounty/u-pad1221-the-one-sentence-dev-horror-story-767a61c9?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-sentence-dev-horror-story-767a61c9)
+[![rank](https://make.fun/badge/u-pad1221-the-one-sentence-dev-horror-story-767a61c9/salim2242005/one-sentence-dev-horror-story/rank.svg)](https://make.fun/bounty/u-pad1221-the-one-sentence-dev-horror-story-767a61c9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-sentence-dev-horror-story-767a61c9)
+[![reward](https://make.fun/badge/u-pad1221-the-one-sentence-dev-horror-story-767a61c9/salim2242005/one-sentence-dev-horror-story/reward.svg)](https://make.fun/bounty/u-pad1221-the-one-sentence-dev-horror-story-767a61c9?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-sentence-dev-horror-story-767a61c9)
 
 One horror story for developers, told in exactly one sentence of no more
 than 200 characters — an entry for the
